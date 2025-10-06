@@ -9,7 +9,7 @@ Este projeto é um exemplo prático de CRUD usando:
 
 ### 1. Clonar o repositório
 ```bash
-git clone https://github.com/Gbrito-code/Aula-Postgresql.git
+git https://github.com/Raul9777/Aula-PostGresql-main.git
 ```
 
 ### 2. Criar ambiente virtual (opcinal)
